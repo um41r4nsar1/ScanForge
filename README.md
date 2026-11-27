@@ -147,5 +147,5 @@ Build with sanitizers yourself:
 gcc -O1 -g -fsanitize=address,undefined -D_GNU_SOURCE src/*.c -o scanforge-asan -lssl -lcrypto -lpthread
 ```
 
-##NOTICE:
+## NOTICE:
 This tool is only available for Enterprises and Corporates, this tool will be regularly updated weekly or monthly!.
