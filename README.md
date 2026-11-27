@@ -1,4 +1,5 @@
-# ScanForge
+# ScanForge 
+## (For Enterprises only)
 <img width="3780" height="1890" alt="_Scanforge__" src="https://github.com/user-attachments/assets/5fedddc6-84a6-4e15-aeb4-e6b5665098f4" />
 
 A terminal-based vulnerability scanner for websites and networks. The scan engine is written in C (about 90% of the code); report generation and NVD tooling are in Python (about 10%).
