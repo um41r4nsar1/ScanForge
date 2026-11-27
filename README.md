@@ -1,4 +1,5 @@
 # ScanForge
+<img width="3780" height="1890" alt="_Scanforge__" src="https://github.com/user-attachments/assets/5fedddc6-84a6-4e15-aeb4-e6b5665098f4" />
 
 A terminal-based vulnerability scanner for websites and networks. The scan engine is written in C (about 90% of the code); report generation and NVD tooling are in Python (about 10%).
 
@@ -36,18 +37,6 @@ Every finding carries a severity (CRITICAL / HIGH / MEDIUM / LOW / INFO), a stab
 ## Build
 
 Requirements: GCC or Clang, `make`, OpenSSL development headers, Python 3.8+ (reports only, standard library only).
-
-```bash
-# Debian / Ubuntu
-sudo apt install build-essential libssl-dev
-# Fedora / RHEL
-sudo dnf install gcc make openssl-devel
-# macOS (Homebrew)
-brew install openssl   # then: make CFLAGS="-I$(brew --prefix openssl)/include" LIBS="-L$(brew --prefix openssl)/lib -lssl -lcrypto"
-
-make            # builds ./scanforge (PIE, RELRO, stack protector, FORTIFY)
-sudo make install
-```
 
 ## Usage
 
@@ -157,6 +146,5 @@ Build with sanitizers yourself:
 gcc -O1 -g -fsanitize=address,undefined -D_GNU_SOURCE src/*.c -o scanforge-asan -lssl -lcrypto -lpthread
 ```
 
-## License
-
-Choose a license before publishing (MIT or Apache-2.0 are common for security tooling).
+##NOTICE:
+This tool is only available for Enterprises and Corporates, this tool will be regularly updated weekly or monthly!.
